@@ -78,7 +78,7 @@
 </div>
 
 <div align="center">
-  <a href="https://t.me/asadbek__rajabboyev">
+  <a href="https://t.me/asadbek_rajabboyev">
     <img src="https://img.shields.io/badge/Telegram-1DA1F2?style=for-the-badge&logo=telegram&logoColor=white" />
   </a>&nbsp;
   <a href="mailto:shkoga.irbuc@gmail.com">
